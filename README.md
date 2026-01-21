@@ -1,0 +1,2 @@
+# manifest
+Board game
